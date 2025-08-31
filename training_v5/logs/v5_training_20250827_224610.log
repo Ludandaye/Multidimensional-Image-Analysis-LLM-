@@ -1,0 +1,9 @@
+2025-08-27 22:46:13,378 | INFO | Class weights: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+2025-08-27 22:46:13,378 | INFO | V5 TRAIN start: epochs=20, steps/epoch=50
+2025-08-27 22:46:15,752 | INFO | Resumed from training_v5/outputs/checkpoints/latest_v5.pt at epoch 12, best_acc=0.1250
+2025-08-27 22:47:02,233 | INFO | Progress - batch 50/50 | loss=2.0975
+2025-08-27 22:47:13,352 | INFO | Epoch 13/20 | loss=2.2509 | val_acc=0.0800
+2025-08-27 22:48:04,323 | INFO | Progress - batch 50/50 | loss=2.3100
+2025-08-27 22:48:11,958 | INFO | Epoch 14/20 | loss=2.2550 | val_acc=0.1000
+2025-08-27 22:49:02,195 | INFO | Progress - batch 50/50 | loss=2.2131
+2025-08-27 22:49:08,328 | INFO | Epoch 15/20 | loss=2.2626 | val_acc=0.0900

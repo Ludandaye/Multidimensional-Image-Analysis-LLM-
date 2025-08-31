@@ -1,0 +1,24 @@
+2025-08-26 10:01:20,470 | INFO | V5 TRAIN start: epochs=500, steps/epoch=50
+2025-08-26 10:01:20,775 | INFO | Resumed from training_v5/outputs/checkpoints/latest_v5.pt at epoch 5, best_acc=0.1150
+2025-08-26 10:01:32,449 | INFO | Progress - batch 50/50 | loss=2.2198
+2025-08-26 10:01:35,548 | INFO | Epoch 6/500 | loss=2.3461 | val_acc=0.1050
+2025-08-26 10:01:51,707 | INFO | Progress - batch 50/50 | loss=1.9700
+2025-08-26 10:01:54,745 | INFO | Epoch 7/500 | loss=2.2128 | val_acc=0.0900
+2025-08-26 10:02:10,918 | INFO | Progress - batch 50/50 | loss=2.3155
+2025-08-26 10:02:13,975 | INFO | Epoch 8/500 | loss=2.1842 | val_acc=0.0750
+2025-08-26 10:02:30,142 | INFO | Progress - batch 50/50 | loss=2.0299
+2025-08-26 10:02:33,210 | INFO | Epoch 9/500 | loss=2.1406 | val_acc=0.0800
+2025-08-26 10:02:49,391 | INFO | Progress - batch 50/50 | loss=2.1784
+2025-08-26 10:02:52,499 | INFO | Epoch 10/500 | loss=2.1741 | val_acc=0.1000
+2025-08-26 10:03:08,734 | INFO | Progress - batch 50/50 | loss=2.1120
+2025-08-26 10:03:11,973 | INFO | Epoch 11/500 | loss=2.1304 | val_acc=0.0750
+2025-08-26 10:03:28,710 | INFO | Progress - batch 50/50 | loss=2.0758
+2025-08-26 10:03:32,729 | INFO | Epoch 12/500 | loss=2.1118 | val_acc=0.1000
+2025-08-26 10:03:51,423 | INFO | Progress - batch 50/50 | loss=2.1186
+2025-08-26 10:03:57,021 | INFO | Epoch 13/500 | loss=2.1107 | val_acc=0.0850
+2025-08-26 10:04:17,829 | INFO | Progress - batch 50/50 | loss=2.2540
+2025-08-26 10:04:24,034 | INFO | Epoch 14/500 | loss=2.0916 | val_acc=0.0850
+2025-08-26 10:04:45,327 | INFO | Progress - batch 50/50 | loss=2.0456
+2025-08-26 10:04:51,472 | INFO | Epoch 15/500 | loss=2.0776 | val_acc=0.0750
+2025-08-26 10:05:14,534 | INFO | Progress - batch 50/50 | loss=2.0791
+2025-08-26 10:05:19,926 | INFO | Epoch 16/500 | loss=2.0698 | val_acc=0.0850

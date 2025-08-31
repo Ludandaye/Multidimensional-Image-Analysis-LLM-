@@ -1,0 +1,9 @@
+/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v5/core/trainer_v5.py:31: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = GradScaler()
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v5/core/trainer_v5.py:146: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+`loss_type=None` was set in the config but it is unrecognised.Using the default loss: `ForCausalLMLoss`.
+/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v5/core/model_v5.py:24: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  cls_pos_tensor = torch.tensor(cls_positions, device=hidden_states.device, dtype=torch.long)

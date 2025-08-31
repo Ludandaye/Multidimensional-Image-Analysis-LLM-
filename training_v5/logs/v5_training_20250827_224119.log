@@ -1,0 +1,7 @@
+2025-08-27 22:41:22,187 | INFO | V5 TRAIN start: epochs=1, steps/epoch=100
+2025-08-27 22:41:23,001 | WARNING | Full model load failed, fallback to backbone-only: Error(s) in loading state_dict for GPT2WithCLSHead:
+	Missing key(s) in state_dict: "cls_head.net.1.weight", "cls_head.net.1.bias", "cls_head.net.4.weight", "cls_head.net.4.bias". 
+	Unexpected key(s) in state_dict: "cls_head.weight", "cls_head.bias". 
+2025-08-27 22:41:23,005 | WARNING | Skip optimizer resume due to mismatch: loaded state dict has a different number of parameter groups
+2025-08-27 22:41:23,005 | INFO | Resumed from training_v5/outputs/checkpoints/latest_v5.pt at epoch 500, best_acc=0.1250
+2025-08-27 22:41:23,006 | INFO | V5 TRAIN done in 0.00 min | best_val_acc=0.1250

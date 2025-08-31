@@ -1,0 +1,33 @@
+2025-08-25 00:53:13,233 |     INFO | 📝 日志文件: logs/v4_training_20250825_005313.log
+2025-08-25 00:53:13,233 |     INFO | ✅ V4训练器初始化完成
+2025-08-25 00:53:13,233 |     INFO | 🎯 设备: cuda
+2025-08-25 00:53:13,233 |     INFO | 📊 模型配置: 768d-12层
+2025-08-25 00:53:13,233 |     INFO | 📏 序列长度: 1024
+2025-08-25 00:53:13,233 |     INFO | 🚀 开始V4训练...
+2025-08-25 00:53:13,233 |     INFO | ================================================================================
+2025-08-25 00:53:13,233 |     INFO | ================================================================================
+2025-08-25 00:53:13,233 |     INFO | 🧠 初始化GPT2模型...
+2025-08-25 00:53:15,001 |     INFO | 📊 模型参数: 86,238,720 (0.32 GB)
+2025-08-25 00:53:15,001 |     INFO | ✅ 模型初始化完成
+2025-08-25 00:53:15,002 |     INFO | 📁 加载和准备训练数据...
+2025-08-25 00:53:15,002 |     INFO | 📚 从 ../training_v3/outputs/best_model_silent/vocab.json 加载词汇表
+2025-08-25 00:53:15,002 |     INFO | 📊 词汇表大小: 516 tokens
+2025-08-25 00:53:15,002 |     INFO | 🎯 建立分类目标映射...
+2025-08-25 00:53:15,002 |     INFO | ✅ 分类映射建立完成: 10 个类别
+2025-08-25 00:53:15,002 |     INFO | 🎯 训练目标明确: 在<CLS>位置预测正确的<CLS_X>分类token
+2025-08-25 00:53:15,053 |    ERROR | 
+❌ 训练错误: num_samples should be a positive integer value, but got num_samples=0
+2025-08-25 00:53:15,054 |    ERROR | Traceback (most recent call last):
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 502, in train
+    self._load_and_prepare_data()
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 265, in _load_and_prepare_data
+    self.train_loader = DataLoader(
+                        ^^^^^^^^^^^
+  File "/home/vicuna/anaconda3/lib/python3.11/site-packages/torch/utils/data/dataloader.py", line 385, in __init__
+    sampler = RandomSampler(dataset, generator=generator)  # type: ignore[arg-type]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vicuna/anaconda3/lib/python3.11/site-packages/torch/utils/data/sampler.py", line 156, in __init__
+    raise ValueError(
+ValueError: num_samples should be a positive integer value, but got num_samples=0
+
+2025-08-25 00:53:16,563 |     INFO | 💾 检查点保存: epoch=0, step=0

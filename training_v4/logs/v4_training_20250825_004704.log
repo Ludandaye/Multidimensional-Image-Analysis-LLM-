@@ -1,0 +1,52 @@
+2025-08-25 00:47:04,666 |     INFO | 🔇 静默模式激活
+2025-08-25 00:47:04,666 |     INFO | 📝 日志文件: logs/v4_training_20250825_004704.log
+2025-08-25 00:47:04,666 |     INFO | ✅ V4训练器初始化完成
+2025-08-25 00:47:04,666 |     INFO | 🎯 设备: cuda
+2025-08-25 00:47:04,666 |     INFO | 📊 模型配置: 768d-12层
+2025-08-25 00:47:04,666 |     INFO | 📏 序列长度: 1024
+2025-08-25 00:47:04,666 |     INFO | 🚀 开始V4训练...
+2025-08-25 00:47:04,666 |     INFO | ================================================================================
+2025-08-25 00:47:04,666 |     INFO | ================================================================================
+2025-08-25 00:47:04,666 |     INFO | 🧠 初始化GPT2模型...
+2025-08-25 00:47:06,487 |     INFO | 📊 模型参数: 86,238,720 (0.32 GB)
+2025-08-25 00:47:06,488 |     INFO | ✅ 模型初始化完成
+2025-08-25 00:47:06,488 |     INFO | 📁 加载和准备训练数据...
+2025-08-25 00:47:06,488 |    ERROR | 
+❌ 训练错误: [Errno 2] No such file or directory: '../training_v3/outputs/best_model_silent/vocab.json'
+2025-08-25 00:47:06,489 |    ERROR | Traceback (most recent call last):
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 486, in train
+    self._load_and_prepare_data()
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 218, in _load_and_prepare_data
+    with open(vocab_path, 'r', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../training_v3/outputs/best_model_silent/vocab.json'
+
+2025-08-25 00:47:08,131 |     INFO | 💾 检查点保存: epoch=0, step=0
+/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py:71: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  self.scaler = GradScaler()
+Traceback (most recent call last):
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 566, in main
+    trainer.train()
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 486, in train
+    self._load_and_prepare_data()
+  File "/mnt/d5f4cfb6-8afe-40a4-8650-2965046cd208/Ludandaye/图像识别/多维图片分析/training_v4/core/v4_trainer.py", line 218, in _load_and_prepare_data
+    with open(vocab_path, 'r', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../training_v3/outputs/best_model_silent/vocab.json'
+🎯 训练目标已明确:
+   - 主要任务: 图像分类
+   - 任务描述: 在<CLS>token位置预测正确的<CLS_X>分类token
+
+🎯 训练配置确认:
+   - 序列长度: 1024
+   - 批次大小: 12
+   - 目标准确率: >20%
+
+🎯 Training V4 训练目标摘要
+====================================
+主要任务: 图像分类
+任务描述: 在<CLS>token位置预测正确的<CLS_X>分类token
+成功标准: 分类准确率 > 20%
+====================================
+
+❌ 训练启动失败: [Errno 2] No such file or directory: '../training_v3/outputs/best_model_silent/vocab.json'

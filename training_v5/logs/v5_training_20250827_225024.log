@@ -1,0 +1,6 @@
+2025-08-27 22:50:27,715 | INFO | V5 TRAIN start: epochs=20, steps/epoch=50
+2025-08-27 22:50:29,505 | WARNING | Full model load failed, fallback to backbone-only: Error(s) in loading state_dict for GPT2WithCLSHead:
+	size mismatch for cls_head.net.1.weight: copying a param with shape torch.Size([512, 768]) from checkpoint, the shape in current model is torch.Size([768, 768]).
+	size mismatch for cls_head.net.1.bias: copying a param with shape torch.Size([512]) from checkpoint, the shape in current model is torch.Size([768]).
+	size mismatch for cls_head.net.4.weight: copying a param with shape torch.Size([10, 512]) from checkpoint, the shape in current model is torch.Size([10, 768]).
+2025-08-27 22:50:29,510 | INFO | Resumed from training_v5/outputs/checkpoints/latest_v5.pt at epoch 17, best_acc=0.1250
