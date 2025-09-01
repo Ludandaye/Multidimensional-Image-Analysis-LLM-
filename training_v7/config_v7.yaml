@@ -1,0 +1,45 @@
+# V7训练配置文件
+# 基于backup版本的成功配置，针对v7进行优化
+
+model:
+  type: "gpt2"
+  n_layer: 6          # Transformer层数
+  n_head: 8           # 注意力头数
+  n_embd: 384         # 嵌入维度
+  n_positions: 1024   # 最大序列长度
+  vocab_size: 516     # 词汇表大小（自动从vocab.json获取）
+
+training:
+  batch_size: 16      # 利用A100大显存，增加批次大小
+  num_epochs: 25      # 稍微增加训练轮数
+  learning_rate: 3e-5 # 稍微降低学习率，更稳定训练
+  weight_decay: 0.01  # 权重衰减
+  warmup_steps: 100   # 预热步数
+  gradient_clip: 1.0  # 梯度裁剪
+  
+data:
+  train_data_path: "data/generated_sequences_super_enhanced/sequences_labels_fixed.jsonl"
+  vocab_path: "data/generated_sequences_super_enhanced/vocab.json"
+  codebook_path: "unified_codebook/unified_codebook.csv"
+  kmeans_model_path: "unified_codebook/kmeans_model.pkl"
+  max_length: 1024
+  train_split: 0.8
+  val_split: 0.2
+
+output:
+  output_dir: "outputs"
+  save_steps: 500
+  logging_steps: 50
+  evaluation_steps: 100
+
+hardware:
+  device: "auto"      # 自动选择GPU/CPU
+  mixed_precision: true  # 使用混合精度训练
+  dataloader_num_workers: 4
+
+v7_specific:
+  # v7特有的配置选项
+  use_attention_pooling: true    # 使用注意力池化
+  classification_head_dropout: 0.1
+  enable_gradient_checkpointing: false  # A100显存足够，不需要
+  use_improved_tokenization: true
